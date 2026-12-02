@@ -1,19 +1,19 @@
 {
-    "version": "0.6.0",
+    "version": "0.6.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pachimsh/pachim-cli/releases/download/v0.6.0/pachim_windows_amd64.zip",
+            "url": "https://github.com/pachimsh/pachim-cli/releases/download/v0.6.1/pachim_windows_amd64.zip",
             "bin": [
                 "pachim.exe"
             ],
-            "hash": "07ed7c650589028f85022803bbf461ac3ed884065bca458c2dbe1786572aa30b"
+            "hash": "938373b296ed8c653bfd051609ab42fcd8bbfd6c522f230ff485680b5f03a5b1"
         },
         "arm64": {
-            "url": "https://github.com/pachimsh/pachim-cli/releases/download/v0.6.0/pachim_windows_arm64.zip",
+            "url": "https://github.com/pachimsh/pachim-cli/releases/download/v0.6.1/pachim_windows_arm64.zip",
             "bin": [
                 "pachim.exe"
             ],
-            "hash": "127359e530ac6d40819232db090938bb2be80ca1ef6b13f470c94629352bece4"
+            "hash": "c8d233c34bb0127fd5bf0eb291d0e273c5f172ba6bb6654fc095dea18193ccd4"
         }
     },
     "homepage": "https://pachim.sh",
